@@ -28,6 +28,11 @@ main {
   padding: 56px 24px 80px;
 }
 
+/* 폰 폭(앱 안 웹뷰 포함)에서는 툴바가 이미 위를 띄워 주므로, 앱 메뉴 화면과 같은 24px만 둔다 */
+@media (max-width: 600px) {
+  main { padding-top: 24px; }
+}
+
 h1 {
   margin: 0 0 12px;
   font-family: "Nanum Myeongjo", "AppleMyungjo", serif;
